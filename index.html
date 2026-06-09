@@ -470,6 +470,13 @@
             <span class="skill-badge">Django</span>
           </div>
         </div>
+        <div>
+          <div class="skills-category-label">Cloud</div>
+          <div class="skill-badges">
+            <span class="skill-badge">AWS</span>
+            <span class="skill-badge">Azure</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -483,15 +490,22 @@
 
     <div class="project-card">
       <div class="project-num">01 ——</div>
-      <div class="project-title">Project Title One</div>
+      <div class="project-title">Crypto AI Trading System</div>
       <p class="project-desc">
-        Brief description of what this project does, the problem it solves, and what you learned.
-        Replace this with your actual project summary (2–3 lines).
+        Built an end-to-end AI trading system for BTC &amp; ETH with automated signal generation,
+        order execution, and risk management. Trained CatBoost &amp; XGBoost on 8+ years of data,
+        achieving a <strong style="color:var(--accent)">56% win rate</strong> over 6 weeks of live trading.
+        Engineered a real-time Binance WebSocket pipeline ingesting OHLCV data with 100+ technical
+        indicators, deployed on AWS with zero downtime.
       </p>
       <div class="project-tags">
         <span class="tag">Python</span>
-        <span class="tag">Scikit-learn</span>
+        <span class="tag">CatBoost</span>
+        <span class="tag">XGBoost</span>
         <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Binance API</span>
+        <span class="tag">AWS</span>
       </div>
       <div class="project-links">
         <a href="#" class="project-link">↗ GitHub</a>
@@ -501,52 +515,62 @@
 
     <div class="project-card">
       <div class="project-num">02 ——</div>
-      <div class="project-title">Project Title Two</div>
+      <div class="project-title">Wikipedia Real-Time Data Pipeline</div>
       <p class="project-desc">
-        Describe this project — what dataset you used, what model or approach you took, and
-        what results or accuracy you achieved. Make it specific.
+        Built an end-to-end streaming pipeline that ingests live Wikipedia edits and processes
+        them in real time using Apache Kafka and Spark Structured Streaming — all containerized
+        with Docker. Kafka handles messaging via a <code>wiki-changes</code> topic, Spark consumes
+        and transforms the stream, and output is written with fault-tolerant checkpointing.
       </p>
       <div class="project-tags">
-        <span class="tag">TensorFlow</span>
-        <span class="tag">OpenCV</span>
-        <span class="tag">Flask</span>
+        <span class="tag">Python</span>
+        <span class="tag">Apache Kafka</span>
+        <span class="tag">Apache Spark</span>
+        <span class="tag">Docker</span>
       </div>
       <div class="project-links">
-        <a href="#" class="project-link">↗ GitHub</a>
+        <a href="https://github.com/Faizankhan113/wikipedia-analysis" class="project-link" target="_blank" rel="noopener noreferrer">↗ GitHub</a>
       </div>
     </div>
 
     <div class="project-card">
       <div class="project-num">03 ——</div>
-      <div class="project-title">Project Title Three</div>
+      <div class="project-title">Inventory Management Dashboard</div>
       <p class="project-desc">
-        Another project description. Could be an EDA project, a dashboard, or a data pipeline.
-        Mention the tools and key outcomes.
+        Interactive retail/warehouse dashboard built with Dash, Plotly, and PostgreSQL. Features
+        dynamic profit &amp; sales analytics (monthly/yearly), vendor-wise stock distribution,
+        live delivery tracking, and order placement — with automatic inventory updates on
+        delivery confirmation. SQLAlchemy powers the backend DB integration.
       </p>
       <div class="project-tags">
-        <span class="tag">Power BI</span>
-        <span class="tag">SQL</span>
-        <span class="tag">Excel</span>
+        <span class="tag">Python</span>
+        <span class="tag">Dash</span>
+        <span class="tag">Plotly</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">SQLAlchemy</span>
+        <span class="tag">Pandas</span>
       </div>
       <div class="project-links">
-        <a href="#" class="project-link">↗ GitHub</a>
-        <a href="#" class="project-link">↗ Report</a>
+        <a href="https://github.com/Faizankhan113/Inventory_analyzing_dashboard" class="project-link" target="_blank" rel="noopener noreferrer">↗ GitHub</a>
       </div>
     </div>
 
     <div class="project-card">
       <div class="project-num">04 ——</div>
-      <div class="project-title">Project Title Four</div>
+      <div class="project-title">Book Recommendation System</div>
       <p class="project-desc">
-        Add your 4th project here. Could be a Kaggle competition, internship project, or college mini-project.
+        A hybrid recommendation engine combining collaborative filtering (user similarity scoring)
+        and content-based filtering (author boosting) to surface the top 5 personalised book picks.
+        Built entirely on custom scoring logic — no ML models — and served via a Dash web interface.
       </p>
       <div class="project-tags">
-        <span class="tag">NLP</span>
-        <span class="tag">NLTK</span>
-        <span class="tag">Streamlit</span>
+        <span class="tag">Python</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Dash</span>
+        <span class="tag">Collaborative Filtering</span>
       </div>
       <div class="project-links">
-        <a href="#" class="project-link">↗ GitHub</a>
+        <a href="https://github.com/Faizankhan113/Book_recommendation_system" class="project-link" target="_blank" rel="noopener noreferrer">↗ GitHub</a>
       </div>
     </div>
 
